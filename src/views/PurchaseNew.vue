@@ -66,9 +66,6 @@
                         <!--                                <v-img src="../assets/logos/cambridge.png" contain/>-->
                         <!--                            </v-col>-->
                         <!--                            <v-col cols="3">-->
-                        <!--                                <v-img src="../assets/logos/cern.png" height="55px" contain/>-->
-                        <!--                            </v-col>-->
-                        <!--                            <v-col cols="3">-->
                         <!--                                <v-img src="../assets/logos/cornell.png" contain/>-->
                         <!--                            </v-col>-->
                         <!--                            <v-col cols="3">-->

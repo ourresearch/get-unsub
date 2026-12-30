@@ -17,7 +17,6 @@
 <script>
     const logos = [
         {name: "cambridge",},
-        {name: "cern", height: 55},
         {name: "cornell",},
         {name: "lanl",},
         {name: "duke",},
@@ -41,6 +40,7 @@
         display: flex;
         align-content: center;
         align-items: center;
+        justify-content: center;
         flex-wrap: wrap;
         .img-container {
             width: 100%;
@@ -48,10 +48,6 @@
             height: 35px;
             display: flex;
             justify-content: center;
-
-            &.cern {
-                height: 50px;
-            }
 
             &.lanl {
                 height: 30px;
@@ -70,7 +66,7 @@
     }
     @media only screen and (min-width: 1264px) {
         .logo-images .img-container {
-            width: 16.6666666667%;
+            width: 20%;
         }
     }
 
